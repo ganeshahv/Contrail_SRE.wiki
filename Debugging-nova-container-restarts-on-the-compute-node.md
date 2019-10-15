@@ -1,1 +1,0 @@
-On the compute node, go to /var/lib/docker/volumes/kolla_logs/_data/nova
