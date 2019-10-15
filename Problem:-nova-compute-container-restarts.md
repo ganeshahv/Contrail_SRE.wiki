@@ -5,6 +5,8 @@ nova_compute and nova_libvirt containers continuously restart in a compute node
 
 On the host:
 
+To check logs, go to /var/lib/docker/volumes/kolla_logs/_data/nova
+
 1]. Edit the /etc/libvirt/libvirtd.conf file and make sure the following values are set:
 
 > listen_tls = 0
