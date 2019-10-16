@@ -24,9 +24,9 @@ https://github.com/ganeshahv/Contrail_SRE/blob/master/instances_combined.yml
 
 > ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml playbooks/provision_instances.yml
 
-> ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/install_k8s.yml
+> ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=kubernetes playbooks/install_k8s.yml
 
-> ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/install_contrail.yml
+> ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=kubernetes playbooks/install_contrail.yml
 
 Note: When installing k8s in a non-nested mode, while running the ansible-playbooks, the orchestrator should be openstack only
 
