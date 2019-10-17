@@ -30,8 +30,6 @@ https://github.com/ganeshahv/Contrail_SRE/blob/master/instances_combined.yml
 
 ### Note: 
 
-1]. When installing k8s in a non-nested mode, while running the ansible-playbooks, the orchestrator should be openstack only
+1]. As of R1908, importing multi-orchestrator clusters into command is not supported. So, k8s objects cannot be created in the command. 
 
-2]. As of R1908, importing multi-orchestrator clusters into command is not supported. So, k8s objects cannot be created in the command. 
-
-3]. Ensure the kubemanager is active on the k8s_master node and not on the controller for the pods to get launched successfully. 
+2]. Ensure the kubemanager is active on the k8s_master node and not on the controller for the pods to get launched successfully. 
