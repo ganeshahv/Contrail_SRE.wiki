@@ -4,7 +4,6 @@ Backup procedure
 
 > mkdir /tmp/db-dump
 
-
 > docker cp config_api_1:/etc/contrail/contrail-api.conf /tmp/db-dump/
 
 > docker exec -it config_api_1 bash
