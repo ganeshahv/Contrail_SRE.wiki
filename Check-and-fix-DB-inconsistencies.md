@@ -20,7 +20,8 @@ Therefore, as root user, run the following commands on all the Contrail Controll
 > docker exec -it contrail_config_api bash
 
 > cd /usr/lib/python2.7/site-packages/vnc_cfg_api_server
-python db_manage.py check
+
+> python db_manage.py check
  
 **CLEAN**
 To clean all the supported inconsistencies, run the clean process.
