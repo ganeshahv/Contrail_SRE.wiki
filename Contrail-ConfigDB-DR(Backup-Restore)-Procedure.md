@@ -22,19 +22,19 @@ Recovery procedure
 ===================
 1]. On the controller node, stop all the contrail services which register with Zookeeper.
 
-> for i in `docker ps -a | grep config | awk '{print $1}'`; do docker stop "$i"; done
+> for i in `` `docker ps -a | grep config | awk '{print $1}'` ``; do docker stop "$i"; done
 
-> for i in `docker ps -a | grep analytics | awk '{print $1}'`; do docker stop "$i"; done
+> for i in `` `docker ps -a | grep analytics | awk '{print }'` ``; do docker stop "$i"; done
 
-> for i in `docker ps -a | grep database | awk '{print $1}'`; do docker stop "$i"; done
+> for i in `` `docker ps -a | grep database | awk '{print }'` ``; do docker stop "$i"; done
 
-> for i in `docker ps -a | grep vcente | awk '{print $1}'`; do docker stop "$i"; done
+> for i in `` `docker ps -a | grep vcente | awk '{print }'` ``; do docker stop "$i"; done
 
-> for i in `docker ps -a | grep control | awk '{print $1}'`; do docker stop "$i"; done
+> for i in `` `docker ps -a | grep control | awk '{print }'` ``; do docker stop "$i"; done
 
-> for i in `docker ps -a | grep webui | awk '{print $1}'`; do docker stop "$i"; done
+> for i in `` `docker ps -a | grep webui | awk '{print }'` ``; do docker stop "$i"; done
 
-> for i in `docker ps -a | grep redis | awk '{print $1}'`; do docker stop "$i"; done
+> for i in `` `docker ps -a | grep redis | awk '{print }'` ``; do docker stop "$i"; done
 
 2]. Backup the Zookeeper and Cassandra datastore and manually delete the data files.
 
@@ -48,9 +48,9 @@ Recovery procedure
 
 3]. Start **only** the config cassandra and zookeeper services.
 
-> for i in `docker ps -a | grep config | grep cassa  | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep config | grep cassa  | awk '{print $1}'` ``; do docker start "$i"; done
 
-> for i in `docker ps -a | grep config | grep zoo  | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep config | grep zoo  | awk '{print $1}'` ``; do docker start "$i"; done
 
 4]. Start a new config_api docker and copy the saved config and db-dump into it. 
 
@@ -66,16 +66,16 @@ Recovery procedure
 
 6]. Exit the docker and on the controller node, start all the contrail services which were stopped earlier.
 
-> for i in `docker ps -a | grep config | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep config | awk '{print $1}'` ``; do docker start "$i"; done
 
-> for i in `docker ps -a | grep analytics | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep analytics | awk '{print $1}'` ``; do docker start "$i"; done
 
-> for i in `docker ps -a | grep database | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep database | awk '{print $1}'` ``; do docker start "$i"; done
 
-> for i in `docker ps -a | grep vcente | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep vcente | awk '{print $1}'` ``; do docker start "$i"; done
 
-> for i in `docker ps -a | grep control | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep control | awk '{print $1}'` ``; do docker start "$i"; done
 
-> for i in `docker ps -a | grep webui | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep webui | awk '{print $1}'` ``; do docker start "$i"; done
 
-> for i in `docker ps -a | grep redis | awk '{print $1}'`; do docker start "$i"; done
+> for i in `` `docker ps -a | grep redis | awk '{print $1}'` ``; do docker start "$i"; done
