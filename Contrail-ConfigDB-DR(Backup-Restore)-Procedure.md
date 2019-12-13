@@ -1,3 +1,5 @@
+### NOTE: The restore procedure is meant for debugging purposes only and not configDB restore in a production environment. 
+
 Backup procedure
 =================
 1]. On the first controller, create a backup directory.
