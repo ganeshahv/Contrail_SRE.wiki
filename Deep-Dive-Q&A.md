@@ -16,7 +16,7 @@ In the conf file, the list of controllers is randomised and the first entry is p
 
 **3]. pkt1, pkt2, pkt3**
 
-pNIC ---> vhost0 ---> pkt2(for RPS) ---> pkt1/3(for GRO) ---> VMI
+pNIC ---> pkt2(for RPS) ---> pkt1/3(for GRO) ---> VMI
 
 **4]. Packet Replication**
 
