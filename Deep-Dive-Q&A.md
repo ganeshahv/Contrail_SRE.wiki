@@ -46,5 +46,17 @@ VM1 eth0 <----> Compute1 eth0 <---> Compute2 eth0 <---> VM2 eth0
 
 No vhost0 in this path. 
 
+**6]. Composite Multicast NHs and thier Component NHs.**
 
+COMPOSITE_FABRIC (nexthop towards other computes running vrouter)
+
+COMPOSITE_EVPN (nexthop towards QFX running EVPN)
+
+COMPOSITE_TOR (nexthop towards TSN)
+
+Local_ENCAP (nexthop towards other VMs)
+
+7]. Switchover of the active mcast_controller
+
+The standby mcast_controller should become the active mcast_controller.
 
