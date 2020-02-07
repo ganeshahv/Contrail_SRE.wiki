@@ -34,5 +34,17 @@ pNIC ---> pkt2(for RPS) ---> pkt1/3(for GRO) ---> VMI
 
      a). Only to Local Interfaces.
 
+**5]. MTU of the vhost0**
+
+VM to VM traffic across computes is not affected by the vhost0's MTU. 
+
+It is only traffic directed to the vhost0(host traffic) that undergoes frag. 
+
+So changing vhost0 MTU is harmless in the context of overlay traffic
+
+VM1 eth0 <----> Compute1 eth0 <---> Compute2 eth0 <---> VM2 eth0
+
+No vhost0 in this path. 
+
 
 
