@@ -28,6 +28,15 @@ Check the /var/log/contrail/deploy.log for licensing errors.
 
 Decrypt the license file with gpg --decrypt <.sig>
 
+**Restart deployment upon failure in command deployment**
+
+Get into the command container.
+
+`export CONTRAIL_CONFIG=/etc/contrail/contrail.yml`
+
+`contrailcli set contrail-cluster ed90f6fe-6f67-11ea-9f25-525400024a91  'provisioning_state: NOSTATE`
+
+`tail -f /var/log/contrail/deploy.log`
 
 
 
