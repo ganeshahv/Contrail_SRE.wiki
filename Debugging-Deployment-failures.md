@@ -42,6 +42,12 @@ check the current value of the parameter
 
 `tail -f /var/log/contrail/deploy.log`
 
+**Error running docker: No space**
+
+check the space under /var/* 
+
+`du -smx /var/*`
+
 
 
 
