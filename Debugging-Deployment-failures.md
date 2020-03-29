@@ -32,6 +32,10 @@ Decrypt the license file with gpg --decrypt <.sig>
 
 Get into the command container.
 
+check the current value of the parameter
+
+`contrailcli list contrail-cluster | grep XMPP -A 3`
+
 `export CONTRAIL_CONFIG=/etc/contrail/contrail.yml`
 
 `contrailcli set contrail-cluster ed90f6fe-6f67-11ea-9f25-525400024a91  'provisioning_state: NOSTATE`
