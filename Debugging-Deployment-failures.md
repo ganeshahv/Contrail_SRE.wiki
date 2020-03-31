@@ -48,6 +48,15 @@ check the space under /var/*
 
 `du -smx /var/*`
 
+**Neutron bootstrap container exits**
+
+Check the container logs for 
+
+`oslo_config.cfg.DefaultValueError: Error processing default value cc_2 for Opt type of HostAddress.**`
+
+Soln:
+
+Remove any '_' in the instances name
 
 
 
