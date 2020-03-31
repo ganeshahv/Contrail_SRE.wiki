@@ -14,6 +14,10 @@ Soln:
 
 2]. If yes, do a openstack cleanup and redeploy
 
+do a openstack destroy by running the following command from `/root/contrail-kolla-ansible/ansible` directory
+
+`ansible-playbook -i inventory/my_inventory -e @../etc/kolla/globals.yml -e @../etc/kolla/passwords.yml destroy.yml`
+
 **Command UI is not installed properly**
 
 Soln:
