@@ -34,7 +34,7 @@ Get into the command container.
 
 check the current value of the parameter
 
-`contrailcli list contrail-cluster | grep XMPP -A 3`
+`contrailcli list contrail-cluster | grep uuid`
 
 `export CONTRAIL_CONFIG=/etc/contrail/contrail.yml`
 
