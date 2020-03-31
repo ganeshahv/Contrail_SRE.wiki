@@ -52,7 +52,7 @@ check the space under /var/*
 
 Check the container logs for 
 
-`oslo_config.cfg.DefaultValueError: Error processing default value cc_2 for Opt type of HostAddress.**`
+`oslo_config.cfg.DefaultValueError: Error processing default value cc_2 for Opt type of HostAddress.`
 
 Soln:
 
