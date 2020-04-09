@@ -80,6 +80,9 @@ kvps.add_key_value_pair(kvp)
 
 my_vmi.set_virtual_machine_interface_bindings(kvps)
 my_vmi.add_security_group(my_sg)
+obj_1 = vnc_api.VirtualMachineInterfacePropertiesType()
+obj_1.set_sub_interface_vlan_tag(111)
+my_vmi.set_virtual_machine_interface_properties(obj_1)
 vh.virtual_machine_interface_update(my_vmi)
 ```
 
