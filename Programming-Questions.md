@@ -1,5 +1,6 @@
 **Clock Angle problem**
 
+```
 Hour-hand moves 360deg in 12h or 720m
 
 Hour-hand moves 360deg/12h = 30deg/h and 360deg/720m = 0.5deg/m
@@ -45,6 +46,37 @@ Minute-Hand Angle = 6 * Mdeg
 M = (30/5.5)H
 
 Solution: M = 5.45H
+```
+
+Passing tuples from a txt file
+
+```
+ganeshahv-mbp:~ ganeshahv$ cat register.txt
+Ganesha_HV 37
+Sambhrama_BS 35
+Girish_HV 32
+Pooja_N 30
+ganeshahv-mbp:~ ganeshahv$
+ganeshahv-mbp:~ ganeshahv$ python
+
+WARNING: Python 2.7 is not recommended.
+This version is included in macOS for compatibility with legacy software.
+Future versions of macOS will not include Python 2.7.
+Instead, it is recommended that you transition to using 'python3' from within Terminal.
+
+Python 2.7.16 (default, Feb 29 2020, 01:55:37)
+[GCC 4.2.1 Compatible Apple LLVM 11.0.3 (clang-1103.0.29.20) (-macos10.15-objc- on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> with open('register.txt') as list:
+...     ppl_list=[]
+...     for line in list:
+...         name, age = line.split()
+...         ppl_list.append((name, age))
+...
+>>> ppl_list
+[('Ganesha_HV', '37'), ('Sambhrama_BS', '35'), ('Girish_HV', '32'), ('Pooja_N', '30')]
+>>> ^D
+
  
 
 
