@@ -4,7 +4,7 @@ Soln:
 
 1]. Check if all the nodes are sshable from the command server.
 
-2]. Make sure the /etc/hosts of all the nodes are uniformaly populated.
+2]. Make sure the /etc/hosts of all the nodes are uniformly populated.
 
 **Can\\'t connect to MySQL server**
 
