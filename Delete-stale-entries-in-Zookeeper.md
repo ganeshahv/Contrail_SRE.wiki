@@ -9,16 +9,15 @@ Then execute zkCli.sh in the contrail_config_zookeeper container and connect to 
 > sudo docker exec -it contrail_config_zookeeper zkCli.sh -server <controller_IP>:2181
 
 From the Zookeeper client prompt, you can take a look at the subnets with assignments:
-
-> [zk: 172.22.255.107:2181(CONNECTED) 0] ls /api-server/subnets
-
-> [default-domain:admin:test-network:10.99.87.0]
-
+```
+[zk: 172.22.255.107:2181(CONNECTED) 0] ls /api-server/subnets
+[default-domain:admin:test-network:10.99.87.0]
+```
 And you can see what addresses for those subnets have been assigned:
-
-> [zk: 172.22.255.107:2181(CONNECTED) 1] ls /api-server/subnets/default-domain:admin:test-network:10.99.87.0/24`
-
-> [0174282499, 0174282500]
+```
+[zk: 172.22.255.107:2181(CONNECTED) 1] ls /api-server/subnets/default-domain:admin:test-network:10.99.87.0/24`
+[0174282499, 0174282500]
+```
  
 The numbers 0174282499 and 0174282500 are the decimal number representation of the IP addresses 10.99.87.3 and 10.99.87.4.
 
