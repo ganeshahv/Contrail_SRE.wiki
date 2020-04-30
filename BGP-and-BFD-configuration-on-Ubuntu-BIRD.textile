@@ -1,5 +1,6 @@
 1]. BIRD config for BGPaaS and BFD on the VMI, without BFDoBGPaaS
 
+```
 protocol bfd {
         neighbor 10.10.10.1 local 10.10.10.3;
  }
@@ -26,3 +27,4 @@ protocol bgp {
 protocol bfd {
     neighbor 10.10.10.1 local 10.10.10.3 multihop on;
 }
+```
