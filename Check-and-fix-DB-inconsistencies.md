@@ -10,23 +10,26 @@ The DB services that might write on the Database need to be stopped before the b
 
 Therefore, as root user, run the following commands on all the Contrail Controllers.
 
-> docker stop contrail_config_svc_monitor
-
-> docker stop contrail_config_device_manager
-
-> docker stop contrail_config_schema
+```
+docker stop contrail_config_svc_monitor
+docker stop contrail_config_device_manager
+docker stop contrail_config_schema
+```
  
 **CHECK**
-> docker exec -it contrail_config_api bash
-
-> cd /usr/lib/python2.7/site-packages/vnc_cfg_api_server
-
-> python db_manage.py check
- 
+```
+docker exec -it contrail_config_api bash
+cd /usr/lib/python2.7/site-packages/vnc_cfg_api_server
+python db_manage.py check
+``` 
 **CLEAN**
+
 To clean all the supported inconsistencies, run the clean process.
-> python db_manage.py clean
+
+`python db_manage.py clean`
  
 **HEAL**
+
 To fix all the issues detected by the tool, run the heal process.
-> python db_manage.py heal
+
+`python db_manage.py heal`
