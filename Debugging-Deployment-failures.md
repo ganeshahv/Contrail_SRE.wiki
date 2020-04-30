@@ -6,7 +6,7 @@ Soln:
 
 2]. Make sure the /etc/hosts of all the nodes are uniformly populated.
 
-**Can\\'t connect to MySQL server**
+**Cant connect to MySQL server**
 
 Soln:
 
@@ -15,9 +15,9 @@ Soln:
 2]. If yes, do a openstack cleanup and redeploy
 
 do a openstack destroy by running the following command from `/root/contrail-kolla-ansible/ansible` directory
-
-`ansible-playbook -i inventory/my_inventory -e @../etc/kolla/globals.yml -e @../etc/kolla/passwords.yml destroy.yml`
-
+```
+ansible-playbook -i inventory/my_inventory -e @../etc/kolla/globals.yml -e @../etc/kolla/passwords.yml destroy.yml
+```
 **Command UI is not installed properly**
 
 Soln:
@@ -37,15 +37,12 @@ Decrypt the license file with gpg --decrypt <.sig>
 Get into the command container.
 
 check the current value of the parameter
-
-`contrailcli list contrail-cluster | grep uuid`
-
-`export CONTRAIL_CONFIG=/etc/contrail/contrail.yml`
-
-`contrailcli set contrail-cluster ed90f6fe-6f67-11ea-9f25-525400024a91  'provisioning_state: NOSTATE'`
-
-`tail -f /var/log/contrail/deploy.log`
-
+```
+contrailcli list contrail-cluster | grep uuid
+export CONTRAIL_CONFIG=/etc/contrail/contrail.yml
+contrailcli set contrail-cluster <uuid>  'provisioning_state: NOSTATE'
+tail -f /var/log/contrail/deploy.log
+```
 **Error running docker: No space**
 
 check the space under /var/* 
