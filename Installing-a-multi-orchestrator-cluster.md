@@ -21,12 +21,11 @@ https://github.com/ganeshahv/Contrail_SRE/blob/master/instances_combined.yml
 
 5]. Run the following playbooks to install k8s in non-nested mode:
 
-
-> ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/configure_instances.yml 
-
-> ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/install_k8s.yml
-
-> ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/install_contrail.yml
+```
+ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/configure_instances.yml 
+ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/install_k8s.yml
+ansible-playbook -i inventory/ -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml -e orchestrator=openstack playbooks/install_contrail.yml
+```
 
 ### Note: 
 
