@@ -6,7 +6,7 @@ To delete stale/locked entries in zk, first, connect to one of the Contrail Cont
 
 Then execute zkCli.sh in the contrail_config_zookeeper container and connect to the server’s address on port 2181 
 
-> sudo docker exec -it contrail_config_zookeeper zkCli.sh -server <controller_IP>:2181
+`sudo docker exec -it contrail_config_zookeeper zkCli.sh -server <controller_IP>:2181`
 
 From the Zookeeper client prompt, you can take a look at the subnets with assignments:
 ```
@@ -23,4 +23,4 @@ The numbers 0174282499 and 0174282500 are the decimal number representation of t
 
 You should be able to delete an unnecessary entry like this:
 
-> delete /api-server/subnets/default-domain:admin:test-network:10.99.87.0/24/0174282499
+`delete /api-server/subnets/default-domain:admin:test-network:10.99.87.0/24/0174282499`
