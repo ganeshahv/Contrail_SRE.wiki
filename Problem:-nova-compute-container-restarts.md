@@ -14,9 +14,9 @@ listen_tcp = 1
 ```
 2]. Edit the /etc/sysconfig/libvirtd file and make sure the follwing line is uncommented: 
 
-> #LIBVIRTD_ARGS="--listen"
+`#LIBVIRTD_ARGS="--listen"`
 
 3]. Restart the libvirtd service till you notice it has failed on the host. 
 
-> systemctl restart libvirtd.service
+`systemctl restart libvirtd.service`
 
