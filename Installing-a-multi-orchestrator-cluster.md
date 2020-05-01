@@ -13,11 +13,11 @@ https://github.com/ganeshahv/Contrail_SRE/blob/master/instances_combined.yml
 
 3]. Inside the contrail_command docker, get into the ansible-deployer directory at the below location: 
 
-> /usr/share/contrail/contrail-ansible-deployer
+`/usr/share/contrail/contrail-ansible-deployer`
 
 4]. The instances.yml is found in :
 
-> /var/tmp/contrail_cluster/<cluster_id>
+`/var/tmp/contrail_cluster/<cluster_id>`
 
 5]. Run the following playbooks to install k8s in non-nested mode:
 
