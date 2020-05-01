@@ -14,7 +14,7 @@ Go to the contrail_api and the contrail_analytics_api file and check the aaa_mod
 
 Edit the entrypoint.sh file
 
-> aaa_mode=no-auth
+`aaa_mode=no-auth`
 
 Save and Exit the docker.
 
