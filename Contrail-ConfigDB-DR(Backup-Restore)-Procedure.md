@@ -4,15 +4,15 @@ Backup procedure
 =================
 1]. On the first controller, create a backup directory.
 
-> mkdir /tmp/db-dump
+`mkdir /tmp/db-dump`
 
 2]. Get inside the config_api docker.
 
-> docker exec -it config_api_1 bash
+`docker exec -it config_api_1 bash`
 
 3]. Use the exim utility to export the db-dump.
 
-> python /usr/lib/python2.7/site-packages/cfgm_common/db_json_exim.py --export-to db-dump.json
+`python /usr/lib/python2.7/site-packages/cfgm_common/db_json_exim.py --export-to db-dump.json`
 
 4]. Exit the docker and copy the contrail_api conf file and the db-dump to the backup directory on the node.
 ```
