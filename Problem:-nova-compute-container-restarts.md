@@ -8,11 +8,10 @@ On the host:
 To check logs, go to /var/lib/docker/volumes/kolla_logs/_data/nova
 
 1]. Edit the /etc/libvirt/libvirtd.conf file and make sure the following values are set:
-
-> listen_tls = 0
-
-> listen_tcp = 1
-
+```
+listen_tls = 0
+listen_tcp = 1
+```
 2]. Edit the /etc/sysconfig/libvirtd file and make sure the follwing line is uncommented: 
 
 > #LIBVIRTD_ARGS="--listen"
