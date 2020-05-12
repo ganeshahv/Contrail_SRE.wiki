@@ -18,6 +18,7 @@ Contrail-Controller:
 5. [DB inconsistency](https://github.com/ganeshahv/Contrail_SRE/wiki/Check-and-fix-DB-inconsistencies)
 6. [webUI issues](https://github.com/ganeshahv/Contrail_SRE/wiki/Debugging-webUI-issues)
 7. [Fabric - ZTP](https://github.com/ganeshahv/Contrail_SRE/wiki/ZTP)
+8. [Cassandra-state-detected-down](https://github.com/ganeshahv/Contrail_SRE/wiki/Cassandra-state-detected-down)
 
 Deployment:
 
