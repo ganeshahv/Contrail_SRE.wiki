@@ -7,9 +7,14 @@ This will describe the procedure to configure vRouter in GW mode and few tests a
 
 `VROUTER_AGENT__DEFAULT__gateway_mode=server`
 
-2]. Restart the agent docker and see that the change is reflected in the agent.conf file:
+2]. Recreate the agent docker and see that the change is reflected in the agent.conf file:
 
 ```
+cd /etc/contrail/vrouter/
+docker stop vrouter_vrouter-agent_1
+docker rm vrouter_vrouter-agent_1
+docker-compose up -d
+docker exec -it vrouter_vrouter-agent_1 bash
 (vrouter-agent)[root@r2ru1 /]$ cat /etc/contrail/contrail-vrouter-agent.conf | grep gateway
 gateway=100.100.100.100
 gateway_mode = server
