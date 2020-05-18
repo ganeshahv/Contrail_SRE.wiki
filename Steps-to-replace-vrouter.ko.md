@@ -7,7 +7,7 @@ rmmod vrouter
 docker start vrouter_vrouter-agent_1
 ```
 
-**Method 2**
+**Method 2 - ONLY IF YOU ARE CONFIDENT THAT THERE IS NO ISSUE WITH THE VROUTER **
 
 ```
 On the compute node,
