@@ -19,6 +19,7 @@ Contrail-Controller:
 6. [webUI issues](https://github.com/ganeshahv/Contrail_SRE/wiki/Debugging-webUI-issues)
 7. [Fabric - ZTP](https://github.com/ganeshahv/Contrail_SRE/wiki/ZTP)
 8. [Cassandra-state-detected-down](https://github.com/ganeshahv/Contrail_SRE/wiki/Cassandra-state-detected-down)
+9. [control-and-collector-services-initializing](https://github.com/ganeshahv/Contrail_SRE/wiki/control-and-collector-services-initializing)
 
 Deployment:
 
