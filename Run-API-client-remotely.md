@@ -15,4 +15,4 @@ docker cp config_api_1:/usr/lib/python2.7/site-packages/cfgm_common ./
 ```
 Copy the two directories recursively to your box.
 
-Use /usr/bin/python3 on the box to run scripts such as these: https://github.com/ganeshahv/Contrail_SRE/blob/master/script_to_create_vpg.py
+Use /usr/bin/python3 on the box to run scripts such as these: https://github.com/ganeshahv/Contrail_SRE/blob/master/vnc_api/script_to_create_vpg.py
