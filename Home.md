@@ -8,6 +8,7 @@ Contrail-vRouter-Agent:
 4. [vRouter in Gateway mode](https://github.com/ganeshahv/Contrail_SRE/wiki/vRouter-in-Gateway-Mode)
 5. [Getting BT on a core file](https://github.com/ganeshahv/Contrail_SRE/wiki/Getting-Backtrace-on-a-core-file)
 6. [Nova-compute restarts](https://github.com/ganeshahv/Contrail_SRE/wiki/Problem:-nova-compute-container-restarts)
+7. [LBaaS - HaProxy](https://github.com/ganeshahv/Contrail_SRE/wiki/haproxy-conf)
 
 Contrail-Controller:
 
