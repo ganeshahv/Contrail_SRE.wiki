@@ -1,5 +1,7 @@
 The following heat-template shows how to create multiple subnets in a VN and assign a IP to a VMI from any of the  subnets.
 
+https://github.com/ganeshahv/Contrail_SRE/blob/master/Heat/vn_multiple_subnets.yaml
+
 1. We can use Neutron resource to create a VN with multiple subnets and refer to the UUID of these subnets to create Instance IPs.
    1. However, with this approach we would not be able to add contrail-specific properties to the Virtual-network via a heat stack update. 
 
