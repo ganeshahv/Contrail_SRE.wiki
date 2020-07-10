@@ -47,7 +47,7 @@ juju add-machine ssh:root@192.168.1.50 --constraints tags=k8s_node
 
 6]. Get the contrail_k8s bundle from <https://jaas.ai/u/juniper-os-software/contrail-k8s>
 
-7]. Edit the bundle file to set the correct machines, services and relations as in the [example](https://github.com/ganeshahv/Contrail_SRE/blob/master/contrail_k8s_juju_bundle.yaml) file.
+7]. Edit the bundle file to set the correct machines, services and relations as in the [example](https://github.com/ganeshahv/Contrail_SRE/blob/master/Deployment/contrail_k8s_juju_bundle.yaml) file.
 
 8]. Deploy using the command `juju deploy ./bundle.yaml --map-machines=existing,17=17,18=18,19=19,20=20`
 
