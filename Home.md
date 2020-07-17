@@ -40,6 +40,7 @@ JunOS:
 1. [Ubuntu-bird](https://github.com/ganeshahv/Contrail_SRE/wiki/BGP-and-BFD-configuration-on-Ubuntu-BIRD)
 2. [VRRP](https://github.com/ganeshahv/Contrail_SRE/wiki/Configuring-VRRP-on-vSRX)
 3. [MPLSoUDP Tunnel](https://github.com/ganeshahv/Contrail_SRE/wiki/MPLSoUDP-tunnel-configuration-on-MX)
+4. [eBGP between MX and Contrail](https://github.com/ganeshahv/Contrail_SRE/wiki/eBGP-btw-Contrail-and-MX-(Hidden-reason:-MPLS-not-enabled-on-interface))
 
 Technical Discussions:
 
