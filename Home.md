@@ -24,6 +24,7 @@ Contrail-Controller:
 10. [Request-too-large-ERROR](https://github.com/ganeshahv/Contrail_SRE/wiki/Request-too-large-ERROR-during-config-operations)
 11. [RHoSP---Overlay-VMs-stuck-in-'BUILD'-state](https://github.com/ganeshahv/Contrail_SRE/wiki/RHoSP---Overlay-VMs-stuck-in-'BUILD'-state)
 12. [Getting IP from a VN with multiple subnets](https://github.com/ganeshahv/Contrail_SRE/wiki/Virtual-networks-with-multiple-subnets)
+13. [Zookeeper is in inactive state](https://github.com/ganeshahv/Contrail_SRE/wiki/Zookeeper-status-is-inactive-in-a-cluster)
 
 Deployment:
 
