@@ -37,6 +37,7 @@ Deployment:
 5. [Running-ansible-playbooks-from-inside-the-command-node](https://github.com/ganeshahv/Contrail_SRE/wiki/Running-ansible-playbooks-from-inside-the-command-node)
 6. [In-place upgrade ](https://github.com/ganeshahv/Contrail_SRE/wiki/Upgrade-AIO-setup-between-releases(Contrail-only,-no-openstack))
 7. [Zero-Impact-Upgrade-on-a-RHoSP-setup](https://github.com/ganeshahv/Contrail_SRE/wiki/Zero-Impact-Upgrade-on-a-RHoSP-setup)
+8. [List tags and catalog on repo](https://github.com/ganeshahv/Contrail_SRE/wiki/List-tags-on-repo)
 
 JunOS:
 
