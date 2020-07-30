@@ -1,6 +1,8 @@
 ### External repo
 
-`curl -u username:password -X GET "https://hub.juniper.net/v2/contrail/contrail-vrouter-agent/tags/list" | json_pp`
+```
+curl -u username:password -X GET "https://hub.juniper.net/v2/contrail/contrail-vrouter-agent/tags/list" | json_pp
+```
 
 ### Internal repo
 
