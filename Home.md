@@ -57,7 +57,5 @@ Programming:
 Linux Fundamentals:
 
 1. [KB](https://github.com/ganeshahv/Contrail_SRE/wiki/Knowledge-Bank)
-2. [cgroups](https://github.com/ganeshahv/Contrail_SRE/wiki/cgroups)
-3. [netns](https://github.com/ganeshahv/Contrail_SRE/wiki/netns)
-4. [unionfs](https://github.com/ganeshahv/Contrail_SRE/wiki/unionfs)
+2. [Virtualization-Fundamentals---Hands-On](https://github.com/ganeshahv/Contrail_SRE/wiki/Virtualization-Fundamentals---Hands-On)
 5. [Virtualization-Mechanisms](https://github.com/ganeshahv/Contrail_SRE/wiki/Virtualization-Mechanisms)
