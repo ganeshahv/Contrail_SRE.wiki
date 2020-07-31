@@ -29,3 +29,14 @@ ganeshahv_juniper_net@ganeshahv-instance-1:~# lxc-info -n ganeshahv_lxc1
 ganeshahv_juniper_net@ganeshahv-instance-1:~# lxc-stop -n ganeshahv_lxc1
 ganeshahv_juniper_net@ganeshahv-instance-1:~# lxc-destroy -n ganeshahv_lxc1
 ```
+
+### systemd-nspawn
+```
+apt install -y systemd-container
+debootstrap --arch=amd64 stable ~/DebianContainer
+systemd-nspawn -bD ~/DebianContainer/
+machinectl list
+machinectl show DebianContainer
+machinectl status DebianContainer
+machinectl terminate DebianContainer
+```
