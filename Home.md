@@ -61,3 +61,4 @@ Linux Fundamentals:
 3. [Virtualization-Mechanisms](https://github.com/ganeshahv/Contrail_SRE/wiki/Virtualization-Mechanisms)
 4. [Virtualization-Mechanisms---Hands-On](https://github.com/ganeshahv/Contrail_SRE/wiki/Virtualization-Mechanisms---Hands-On)
 5. [Container-Standards-and-Runtimes](https://github.com/ganeshahv/Contrail_SRE/wiki/Container-Standards-and-Runtimes)
+6. [Container-Images](https://github.com/ganeshahv/Contrail_SRE/wiki/Container-Images)
