@@ -15,3 +15,9 @@
 1. Docker Desktop on Mac and Windows allows the mounting of a host directory inside a container.
 1. Docker Desktop installs Docker Compose, Command Line Client and Docker Engine. 
 1. Docker Client is capable of communicating with a remote Docker Daemon. 
+1. A container image is mapped to a running container in Read-Only mode.
+1. The command `docker container commit` creates an on-disk copy of a container’s ephemeral storage.
+1. Docker images are versioned with Image Tag.
+1. Rkt downloads a container image with `rkt fetch`.
+1. Dockerfile is the source of the instructions used by Buildah to create images.
+1. There are similarities between Podman commands and Docker. 
