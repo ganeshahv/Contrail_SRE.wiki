@@ -21,3 +21,8 @@
 1. Rkt downloads a container image with `rkt fetch`.
 1. Dockerfile is the source of the instructions used by Buildah to create images.
 1. There are similarities between Podman commands and Docker. 
+1. With Docker, a container can be referred by its name, ID and partial ID.
+1. With rkt we can create a Pod from a Docker container image.
+1. `docker container inspect` and `podman container inspect` can be used to display detailed information about a container.
+1. While creating a container, we create a process on the host running the container runtime.
+1. `docker container commit` and `rkt export` help to create a new image from a container or Pod.
