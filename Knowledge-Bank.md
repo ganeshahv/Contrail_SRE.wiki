@@ -26,3 +26,10 @@
 1. `docker container inspect` and `podman container inspect` can be used to display detailed information about a container.
 1. While creating a container, we create a process on the host running the container runtime.
 1. `docker container commit` and `rkt export` help to create a new image from a container or Pod.
+1. A container image is not a runtime object.
+1. Build from scratch or From a running container or Image conversion are all image creation methods.
+1. Containers can be created from images, and images can be created from containers.
+1. A container image can be created from a running container, a base container image, a File containing a set of instructions.
+1. We can share Containerfiles or Dockerfiles to enable image builds.
+1. Dockerfiles and Containerfiles include build time instructions like SHELL, FROM and RUN.
+1. Dockerfiles and Containerfiles include run time instructions like CMD and ENTRYPOINT. 
