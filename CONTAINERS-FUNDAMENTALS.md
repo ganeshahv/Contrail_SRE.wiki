@@ -113,3 +113,7 @@ machinectl terminate DebianContainer
 1. Cgroups help set resource usage limits the container process can consume on the host system.
 1. A widely used feature of Docker is its capability to build container images out of running containers. With `docker commit`, we can create an image from a container and its most recent configuration.
 1. Running as a daemon is not supported by rkt.
+
+### Container Networking
+
+1. CRI-O, the Kubernetes container runtime, has its networking designed to work with Kubernetes pods. Pod networking is set up through the Container Network Interface (CNI). 
