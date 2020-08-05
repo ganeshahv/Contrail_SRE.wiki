@@ -33,3 +33,9 @@
 1. We can share Containerfiles or Dockerfiles to enable image builds.
 1. Dockerfiles and Containerfiles include build time instructions like SHELL, FROM and RUN.
 1. Dockerfiles and Containerfiles include run time instructions like CMD and ENTRYPOINT. 
+1. Docker uses *bridge* network driver by default to connect containers.
+1. Docker uses Container Network Model(CNM). 
+1. `docker network inspect` displays network information.
+1. Containers can share a network namespace on the same system.
+1. ptp, bridge, macvlan, ipvlan are built-in network types of rkt.
+1. CRI-O uses Container Network Interface (CNI).
