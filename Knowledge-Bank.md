@@ -39,3 +39,6 @@
 1. Containers can share a network namespace on the same system.
 1. ptp, bridge, macvlan, ipvlan are built-in network types of rkt.
 1. CRI-O uses Container Network Interface (CNI).
+1. If we delete an existing file from a container, the file *does not* get deleted from the base container image storage layer.
+1. We use Host volumes to mount a host directory inside a Pod with rkt.
+1. `overlayfs` is the default storage driver for CRI-O.
