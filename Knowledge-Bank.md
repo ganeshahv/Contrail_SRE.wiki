@@ -1,3 +1,4 @@
+### Virtualization Fundamentals
 1. System resources like mnt, pid and network can be virtualized with namespaces.
 1. On Linux we can limit process resources with Control Groups.
 1. We can transparently overlay two or more directories, stacked one over another with UnionFS.
@@ -42,3 +43,10 @@
 1. If we delete an existing file from a container, the file *does not* get deleted from the base container image storage layer.
 1. We use Host volumes to mount a host directory inside a Pod with rkt.
 1. `overlayfs` is the default storage driver for CRI-O.
+
+### Kubernetes Fundamentals
+
+1. One or more containers, Shared IP address and One namespace are part of a Pod.
+1. Google developed Borg as an internal project.
+1. Objects and the state of the cluster are stored in etcd.
+1. Watch-loops or controllers interrogate the kube-apiserver or kubelet for a particular object state.
