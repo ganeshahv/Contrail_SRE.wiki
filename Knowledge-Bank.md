@@ -50,3 +50,7 @@
 1. Google developed Borg as an internal project.
 1. Objects and the state of the cluster are stored in etcd.
 1. Watch-loops or controllers interrogate the kube-apiserver or kubelet for a particular object state.
+1. *kubeadm* command is used to create a cluster and add nodes.
+1. *kubectl* is the main binary for working with objects of a Kubernetes cluster.
+1. There can be *one* pod networks per cluster.
+1. The kube config file contains Endpoints, SSL keys and Contexts.
