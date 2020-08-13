@@ -54,3 +54,8 @@
 1. *kubectl* is the main binary for working with objects of a Kubernetes cluster.
 1. There can be *one* pod networks per cluster.
 1. The kube config file contains Endpoints, SSL keys and Contexts.
+1. Pod is the smallest object or unit we can work with in Kubernetes.
+1. Only one IP addresses can be configured for a Pod.
+1. kube-apiserver is the main configuration agent on a master server.
+1. kubelet is the main agent on a worker node.
+1. Service connects other resources together and handles Ingress and Egress traffic.
