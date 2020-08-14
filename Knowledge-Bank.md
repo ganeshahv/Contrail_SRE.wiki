@@ -59,3 +59,7 @@
 1. kube-apiserver is the main configuration agent on a master server.
 1. kubelet is the main agent on a worker node.
 1. Service connects other resources together and handles Ingress and Egress traffic.
+1. Kubernetes uses a RESTful API-driven architecture, accepting standard HTTP verbs.
+1. Annotations allow for metadata to be included with an object that may be helpful outside the Kubernetes object interaction.
+1. kind, metadata, apiVersion and spec must be included in a pod template.
+1. *--all-namespaces* should be appended to the command in order to affect every namespace with kubectl.
