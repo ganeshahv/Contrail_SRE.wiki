@@ -63,3 +63,9 @@
 1. Annotations allow for metadata to be included with an object that may be helpful outside the Kubernetes object interaction.
 1. kind, metadata, apiVersion and spec must be included in a pod template.
 1. *--all-namespaces* should be appended to the command in order to affect every namespace with kubectl.
+1. All API versions should *not* be considered stable.
+1. Deployment is the suggested object for deploying and scaling an application.
+1. Container, Pod, ReplicaSet, Deployment is the correct order of Kubernetes objects.
+1. DaemonSet runs **one** pod on each node.
+1. Horizontal Pod Autoscaling scales resources based on CPU usage (50% by default).
+1. Jobs and CronJobs belong to the batch api group. 
