@@ -69,3 +69,8 @@
 1. DaemonSet runs **one** pod on each node.
 1. Horizontal Pod Autoscaling scales resources based on CPU usage (50% by default).
 1. Jobs and CronJobs belong to the batch api group. 
+1. *replicas* is a deployment value which determines the number of duplicate Pods deployed.
+1. * selector* is a header value having to do with updating Pods.
+1. * label* metadata is used to select an object with kubectl, based on an arbitrary string, regardless of the object type.
+1. We pass *history* to the kubectl rollout command to view object revisions.
+1. We pass *undo* to the kubectl rollout command in order to return to a previous version.
