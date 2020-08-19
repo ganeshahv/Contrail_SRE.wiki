@@ -9,11 +9,24 @@ Prereq: Your environment is running Contrail Release 1912 and upgrading to Contr
 
 3]. The files in the undercloud that were used for deployment can be reused for the upgrade.
 
-4] Update the `ContrailImageTag` variable in the contrail-services.yaml file at 
+4]. Prepare the overcloud nodes that include Contrail and Openstack containers for the update.
+
+```cd ~/tripleo-heat-templates/tools/contrail
+./import_contrail_container.sh -f /tmp/contrail_container -r svl-artifactory.juniper.net/contrail-nightly -i 1 -t <new_tag, like 1912.L2.47-rhel>
+openstack overcloud container image upload --config-file /tmp/contrail_container
+```
+5]. To verify if the right repos have been added:
+
+```
+curl 192.168.24.1:8787/v2/_catalog
+curl http://192.168.24.1:8787/v2/contrail-nightly/contrail-vrouter-agent-dpdk/tags/list
+```
+
+6] Update the `ContrailImageTag` variable in the contrail-services.yaml file at 
 
 `/home/stack/tripleo-heat-templates/environments/contrail/contrail-services.yaml`
 
-5]. Update the overcloud by referring the same files used for overcloud deployment
+7]. Update the overcloud by referring the same files used for overcloud deployment
 
 ```
 openstack overcloud update prepare 
@@ -26,18 +39,7 @@ openstack overcloud update prepare
 --roles-file ~/tripleo-heat-templates/roles_data_contrail_aio.yaml
 ```
 
-6]. Prepare the overcloud nodes that include Contrail and Openstack containers for the update.
 
-```cd ~/tripleo-heat-templates/tools/contrail
-./import_contrail_container.sh -f /tmp/contrail_container -r svl-artifactory.juniper.net/contrail-nightly -i 1 -t <new_tag, like 1912.L2.47-rhel>
-openstack overcloud container image upload --config-file /tmp/contrail_container
-```
-7]. To verify if the right repos have been added:
-
-```
-curl 192.168.24.1:8787/v2/_catalog
-curl http://192.168.24.1:8787/v2/contrail-nightly/contrail-vrouter-agent-dpdk/tags/list
-```
 
 8]. Enable subscription on all the overcloud nodes:
 
