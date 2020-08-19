@@ -74,3 +74,7 @@
 1. * label* metadata is used to select an object with kubectl, based on an arbitrary string, regardless of the object type.
 1. We pass *history* to the kubectl rollout command to view object revisions.
 1. We pass *undo* to the kubectl rollout command in order to return to a previous version.
+1. ClusterIP, NodePort, LoadBalancer and ExternalName are Kubernetes service types.
+1. kube-proxy watches the API server for configuration changes and iptable updates.
+1. LoadBalancer spreads packets among Pods in a Deployment automatically.
+1. *kubectl proxy* starts a local proxy, which is useful for development and testing.
