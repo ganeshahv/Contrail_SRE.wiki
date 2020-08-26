@@ -30,7 +30,8 @@ NAME      STATUS        VOLUME    CAPACITY   ACCESS MODES   STORAGECLASS   AGE
 myclaim   Terminating   10gpv01   10Gi       RWO                           5h39m
 ```
 ### Soln
-Edit the pv and the pvc resource and delete the finalizers stanza
+Edit the pv and the pvc resource and delete the finalizers stanza. Finalizers are arbitrary string values, that when present ensure that a hard delete of a resource is not possible while they exist.
+
 ```
 ubuntu@ip-172-31-32-211:~$ kubectl edit pv 10gpv01
 persistentvolume/10gpv01 edited
