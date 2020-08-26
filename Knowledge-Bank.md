@@ -78,3 +78,8 @@
 1. kube-proxy watches the API server for configuration changes and iptable updates.
 1. LoadBalancer spreads packets among Pods in a Deployment automatically.
 1. *kubectl proxy* starts a local proxy, which is useful for development and testing.
+1. Applications need not use persistent storage.
+1. Deployment uses a Persistent Volume Claim.
+1. `persistentVolumeReclaimPolicy` determines what happens to persistent storage upon release.
+1. A Secret contains *encoded* and *not encrypted* data.
+1. ConfigMaps can be created from Literal values, Individual files or Multiple files in the same directory.
