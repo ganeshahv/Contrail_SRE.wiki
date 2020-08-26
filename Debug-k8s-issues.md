@@ -16,3 +16,25 @@ export KUBECONFIG=/home/ubuntu/.kube/config
 kubectl get nodes
 ```
 
+## Problem-2
+
+PersistentVolume and PersistentVolumeClaim stuck in `Terminating` state
+
+```
+ubuntu@ip-172-31-32-211:~$ kubectl get pv
+NAME      CAPACITY   ACCESS MODES   RECLAIM POLICY   STATUS        CLAIM             STORAGECLASS   REASON   AGE
+10gpv01   10Gi       RWO            Retain           Terminating   default/myclaim                           5h55m
+pvvol-1   1Gi        RWX            Retain           Available                                               65m
+ubuntu@ip-172-31-32-211:~$ kubectl get pvc
+NAME      STATUS        VOLUME    CAPACITY   ACCESS MODES   STORAGECLASS   AGE
+myclaim   Terminating   10gpv01   10Gi       RWO                           5h39m
+```
+### Soln
+Edit the pv and the pvc resource and delete the finalizers stanza
+```
+ubuntu@ip-172-31-32-211:~$ kubectl edit pv 10gpv01
+persistentvolume/10gpv01 edited
+ubuntu@ip-172-31-32-211:~$ kubectl edit pvc myclaim
+persistentvolumeclaim/myclaim edited
+```
+
