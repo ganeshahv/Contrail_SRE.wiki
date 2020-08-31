@@ -38,4 +38,84 @@ persistentvolume/10gpv01 edited
 ubuntu@ip-172-31-32-211:~$ kubectl edit pvc myclaim
 persistentvolumeclaim/myclaim edited
 ```
+## Problem-3
+
+Unable to do a curl to the master k8s node when using a Ingress.
+Only the worker node is listed in the endpoint info. 
+
+```
+ubuntu@ip-172-31-32-211:~$ curl  -H "Host: www.giri.com" http://<master_node_public_IP> 
+curl: (7) Failed to connect to 13.235.214.225 port 80: Connection refused
+
+ubuntu@ip-172-31-32-211:~$ kubectl describe ep -n kube-system traefik-ingress-service
+Name:         traefik-ingress-service
+Namespace:    kube-system
+Labels:       <none>
+Annotations:  endpoints.kubernetes.io/last-change-trigger-time: 2020-08-31T07:18:48Z
+apiVersion: v1
+Subsets:
+  Addresses:          192.168.89.13
+  NotReadyAddresses:  <none>
+  Ports:
+    Name   Port  Protocol
+    ----   ----  --------
+    admin  8080  TCP
+    web    80    TCP
+
+Events:  <none>
+
+```
+
+### Soln
+
+The master node had a taint and hence the ingress-controllers were not launching on it. 
+
+Only one pod was being launched on the worker node. 
+
+This is because Daemonset launched one pod on all the nodes, 
+
+unlike Deployment where replicas are launched based on the user input. 
+
+```
+ubuntu@ip-172-31-32-211:~$ kubectl get po -n kube-system -o wide | grep traefi
+traefik-ingress-controller-lv9nv           1/1     Running   0  
+
+ubuntu@ip-172-31-32-211:~$     kubectl describe nodes | grep -i taint
+Taints:             node-role.kubernetes.io/master:NoSchedule
+```
+
+Removed the taint on the master node, which created the pod on both the nodes.
+
+```
+ubuntu@ip-172-31-32-211:~$ kubectl get po -n kube-system -o wide | grep traefi
+traefik-ingress-controller-d8rfb           1/1     Running   0          25m   172.31.38.235   ip-172-31-38-235   <none>           <none>
+traefik-ingress-controller-ggdmj           1/1     Running   0          25m   172.31.32.211   ip-172-31-32-211   <none>           <none>
+
+ubuntu@ip-172-31-32-211:~$ kubectl describe ep -n kube-system traefik-ingress-service
+Name:         traefik-ingress-service
+Namespace:    kube-system
+Labels:       <none>
+Annotations:  endpoints.kubernetes.io/last-change-trigger-time: 2020-08-31T08:57:25Z
+Subsets:
+  Addresses:          172.31.32.211,172.31.38.235
+  NotReadyAddresses:  <none>
+  Ports:
+    Name   Port  Protocol
+    ----   ----  --------
+    admin  8080  TCP
+    web    80    TCP
+
+Events:  <none>
+ubuntu@ip-172-31-32-211:~$
+
+ubuntu@ip-172-31-32-211:~$ curl  -H "Host: www.shourya.com" http://k8smaster
+<!DOCTYPE html>
+<html>
+<head>
+<titleShourya</title>
+```
+
+
+
+
 
