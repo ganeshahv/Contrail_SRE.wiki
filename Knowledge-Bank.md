@@ -83,3 +83,5 @@
 1. `persistentVolumeReclaimPolicy` determines what happens to persistent storage upon release.
 1. A Secret contains *encoded* and *not encrypted* data.
 1. ConfigMaps can be created from Literal values, Individual files or Multiple files in the same directory.
+1. Efficiency is the main reason to use an Ingress Controller instead of multiple services.
+1. Both L4 and L7 can be configured in Ingress controllers. 
