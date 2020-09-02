@@ -17,3 +17,11 @@
 1. For a single user, GCP resources are structurally organized in a Project.
 1. Auto Mode in GCP means subnets are created in each region.
 1. GCP supports dynamic routes within the cloud.
+
+### OCI
+
+1. Virtual cloud networks are called VCN in OCI.
+1. OCI subnets are not tied to Availability Domains.
+1. There can be 5 DRGs in an OCI Region.
+1. Overlapping IPs are not allowed when peering VCNs in OCI.
+1. In OCI you need to specify a Compartment ID when creating resources.
