@@ -8,3 +8,12 @@
 1. ExpressRoute circuit in Azure can terminate on ExpressRoute Gateway or Virtual Network Gateway.
 1. NVA in Azure is a 3rd party device in the Azure marketplace.
 1. SNAT required for traffic symmetry and User Defined Route Management at scale are the challenges with using an NVA to provide spoke to spoke communication in Azure.
+
+### GCP
+
+1. GCP private dedicated connectivity is referred to as Cloud Interconnect.
+1. A Virtual Machine is an example of a Zonal Resource.
+1. A VPC is an example of a Global Resource.
+1. For a single user, GCP resources are structurally organized in a Project.
+1. Auto Mode in GCP means subnets are created in each region.
+1. GCP supports dynamic routes within the cloud.
