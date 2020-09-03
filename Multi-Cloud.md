@@ -25,3 +25,14 @@
 1. There can be 5 DRGs in an OCI Region.
 1. Overlapping IPs are not allowed when peering VCNs in OCI.
 1. In OCI you need to specify a Compartment ID when creating resources.
+
+### MCNA
+1. Cloud Core, Operations, and Access are the main pillars of the MCNA.
+1. Security and Visibility is inserted throughout the MCNA Architecture.
+1. Normalized Data Plane, Centralized Control Plan which are repeatable across cloud providers is a benefit of having a Multi-Cloud Network Architecture
+1. Go Build, Vendor Lock In and Black Box are some of the Customer Challenges in cloud.
+1. Transit is the most important aspect of any multi-cloud network.
+1. The Cloud Core layer of the MCNA provides Normalized Data plane across clouds.
+1. Cloud Access in MCNA provides common access for SDWAN, Direct Connect options from cloud providers and VPN connectivity.
+1. The core principal of MCNA is a multi-cloud network and security framework for consistent deployment across clouds.
+
