@@ -46,3 +46,15 @@
 1. Aviatrix Transit provides End to End Encryption, is repeatable across Clouds and ensures complete visibility and control.
 1. With Aviatrix HPE, customers can get near line rate encryption within the cloud, between clouds and between on-prem and cloud.
 1. Aviatrix can provide filtering of partner route advertisements through a BGP Approval Process.
+1. Challenges with inserting firewalls in the cloud include: 
+    1. Repackaged Firewall Solution from on-prem world
+    1. Native Firewall Solutions are primarily L4 firewalls
+    1. Customer required to configure and manage routing
+1. Aviatrix can achieve 70G throughput with Firenet
+1. The Aviatrix Site to Cloud offers support for Network Address Translation (NAT), TCP and UDP tunnels and a template driven manner for configuration.
+1. Aviatrix Firenet can orchestrate the firewall deployment, firewall routing, and VNET/VPC routing for NGFW insertion.
+1. The Aviatrix User VPN solution allows profile based granular access control.
+1. DUO, Okta, AD and SAML are some of the 3rd party integrations available for Aviatrix User VPN.
+1. Security Domains allow customers to group VPC/VNETs with common security properties for access.
+1. Aviatrix Site 2 Cloud can also be used to onboard IoT devices.
+1. Aviatrix Private S3 solution provides private access (RFC1918 only) to S3 buckets without the need of public addresses.
