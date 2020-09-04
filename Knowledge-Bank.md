@@ -85,3 +85,6 @@
 1. ConfigMaps can be created from Literal values, Individual files or Multiple files in the same directory.
 1. Efficiency is the main reason to use an Ingress Controller instead of multiple services.
 1. Both L4 and L7 can be configured in Ingress controllers. 
+1. Multiple schedulers can be deployed at the same time.
+1. When a node has been tainted, a Pod requires **toleration** to be deployed on that node.
+1. All taints **do not** cause Pods to stop running on a node
