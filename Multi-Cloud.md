@@ -36,3 +36,13 @@
 1. Cloud Access in MCNA provides common access for SDWAN, Direct Connect options from cloud providers and VPN connectivity.
 1. The core principal of MCNA is a multi-cloud network and security framework for consistent deployment across clouds.
 
+### Aviatrix
+1. Aviatrix Transit Solution is built using Aviatrix IPSEC for encryption by default with option for high performance.
+1. Cloud environments are not natively encrypted, are limited to 1.25G and tied to a single core within compute.
+1. Controller, Gateways and Co-Pilot are the components within the Aviatrix Platform.
+1. Native solutions build tunnels across a single core only limiting the IPSEC to 1.25G.
+1. The Aviatrix FQDN Egress Filter supports both centralized and distributed egress methods.
+1. Aviatrix can extend native AWS features like Guard Duty to provide enforcement of alerts.
+1. Aviatrix Transit provides End to End Encryption, is repeatable across Clouds and ensures complete visibility and control.
+1. With Aviatrix HPE, customers can get near line rate encryption within the cloud, between clouds and between on-prem and cloud.
+1. Aviatrix can provide filtering of partner route advertisements through a BGP Approval Process.
