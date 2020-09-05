@@ -87,4 +87,6 @@
 1. Both L4 and L7 can be configured in Ingress controllers. 
 1. Multiple schedulers can be deployed at the same time.
 1. When a node has been tainted, a Pod requires **toleration** to be deployed on that node.
-1. All taints **do not** cause Pods to stop running on a node
+1. All taints **do not** cause Pods to stop running on a node.
+1. Kubernetes **does not have** built-in cluster-wide logging.
+1. If a container does not provide logging, a Sidecar container could be used to generate and handle logging in the Pod.
