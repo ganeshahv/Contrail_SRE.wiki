@@ -58,3 +58,22 @@
 1. Security Domains allow customers to group VPC/VNETs with common security properties for access.
 1. Aviatrix Site 2 Cloud can also be used to onboard IoT devices.
 1. Aviatrix Private S3 solution provides private access (RFC1918 only) to S3 buckets without the need of public addresses.
+1. Aviatrix is a multi-cloud Terraform provider.
+1. Aviatrix can provide packet captures of live traffic.
+1. Aviatrix uses a Lambda script, an S3 bucket and an auto scaling group for Controller HA in AWS.
+1. Flight Path provides a visual walk-through based on source and destination to highlight path issues.
+1. Limited visibility into native constructs and lack of standard troubleshooting tools like ping, traceroute, etc. are some operational challenges that customers face in the cloud.
+1. The Aviatrix controller can perform auditing of routing constructs. This ensures that no new routes have been added, that can affect end to end network correctness.
+1. Common troubleshooting tasks like ping and traceroute can be run from any Aviatrix gateway.
+1. Aviatrix upgrades are hitless.
+1. Customers can spin up a single Aviatrix controller and on-board multiple cloud accounts for management.
+1. CoPilot must be deployed only once to gain visibility across your multi-cloud network.
+1. CoPilot topology can provide customized visibility options, custom tagging of resources and diagnostic functions from gateways.
+1. CoPilot provides geolocation features for data traffic.
+1. Aviatrix FlowIQ provides netflow data across the multi-cloud network for all traffic seen by gateways.
+1. Flow IQ will provide summarization of netflow data but for specific records we must perform tasks on the gateways.
+1. Aviatrix CoPilot provides intelligent visibility into cloud networks through dynamic topology, netflow, troubleshooting.
+1. CoPilot allows for custom filters to limit data to defined resources, applications, and flows.
+1. A single controller is needed to run a multi-cloud environment consisting of OCI, Azure and GCP.
+1. CloudFormation template from docs.aviatrix.com is the recommended or easiest way of deploying the Aviatrix controller in AWS.
+1. Aviatrix Controller cannot be deployed in a on-prem DC.
