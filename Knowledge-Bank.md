@@ -90,3 +90,5 @@
 1. All taints **do not** cause Pods to stop running on a node.
 1. Kubernetes **does not have** built-in cluster-wide logging.
 1. If a container does not provide logging, a Sidecar container could be used to generate and handle logging in the Pod.
+1. We use Custom Resource Definition when adding a new API object to kube-apiserver.
+1. We use Aggregated APIs to add a new API server to the cluster acting as a subordinate to kube-apiserver.
