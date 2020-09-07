@@ -37,6 +37,22 @@
 1. The core principal of MCNA is a multi-cloud network and security framework for consistent deployment across clouds.
 
 ### Aviatrix
+1. Aviatrix Systems is the pioneer of Multi-Cloud Network Architecture (MCNA).
+1. MCNA provides a consistent and repeatable architecture across multiple clouds.
+1. Aviatrix implements a data plane through dynamic and software-defined routing with a centralized control plane. 
+1. Security is built into the network architecture through segmentation, encryption, ingress and egress filtering, and security services insertion. 
+1. MCNA architecture defines four distinct layers at a high level. These are Cloud Core, Cloud Security, Cloud Access, and Cloud Operations.
+1. ![Architecture](https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/cd74a15b-d3d0-48f0-94c9-9905a5b6df30/h/547.png)
+1. ![](https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/5f48e187-27af-41a2-8522-b4bbad700e9e/h/547.png)
+
+1. A centralised controller is also the entry-point for multi-cloud automation, which can be done using APIs or Terraform.
+1. The Aviatrix gateways act as a Distributed and Common Data-Plane.
+1. Aviatrix services are also integrated with AWS GuardDuty to block malicious activity automatically at the Virtual Private Cloud network level.
+
+1. ![](https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/923c5434-e54b-43bc-a8e6-9653064550ec/h/547.png)
+
+
+### ACE
 1. Aviatrix Transit Solution is built using Aviatrix IPSEC for encryption by default with option for high performance.
 1. Cloud environments are not natively encrypted, are limited to 1.25G and tied to a single core within compute.
 1. Controller, Gateways and Co-Pilot are the components within the Aviatrix Platform.
