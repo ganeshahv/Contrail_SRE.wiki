@@ -92,3 +92,7 @@
 1. If a container does not provide logging, a Sidecar container could be used to generate and handle logging in the Pod.
 1. We use Custom Resource Definition when adding a new API object to kube-apiserver.
 1. We use Aggregated APIs to add a new API server to the cluster acting as a subordinate to kube-apiserver.
+1. Chart is the template that describes the application to deploy, configurations, and dependencies.
+1. A chart deployment output tells us about missing dependencies.
+1. Tiller is the agent that deploys objects based on a chart.
+1. A collection of charts called a Repository
