@@ -22,3 +22,9 @@ https://github.com/ganeshahv/Contrail_SRE/blob/master/ztp.yaml
 NOTE: Do not have any lldp config in the day_0 config
 
 4]. On the command window, start a new fabric with the correct parameters specified. 
+
+5]. For devices which have `et` interfaces, it is advisable to have the following config in the day_0 config file:
+
+`set interfaces et-x/x/x unit 0`
+
+Otherwise, LLDP will not come up between the boxes. 
