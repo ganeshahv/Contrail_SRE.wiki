@@ -17,7 +17,7 @@ Note: The controller should have a IP in the ZTP Management network and the Gate
 
 3]. Prepare the ztp file as shown here: 
 
-https://github.com/ganeshahv/Contrail_SRE/blob/master/ztp.yaml
+https://github.com/ganeshahv/Contrail_SRE/blob/master/Fabric/ztp.yaml
 
 NOTE: Do not have any lldp config in the day_0 config
 
