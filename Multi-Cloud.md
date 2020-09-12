@@ -1,3 +1,7 @@
+### AWS
+
+1. ![](https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/228f1fc9-ae1f-4e88-9b91-c76f0d759a9d/h/547.png)
+
 ### Azure
 
 1. Azure only supports Availability Zones in certain regions.
