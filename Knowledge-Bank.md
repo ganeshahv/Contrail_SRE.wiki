@@ -95,4 +95,5 @@
 1. Chart is the template that describes the application to deploy, configurations, and dependencies.
 1. A chart deployment output tells us about missing dependencies.
 1. Tiller is the agent that deploys objects based on a chart.
-1. A collection of charts called a Repository
+1. A collection of charts called a Repository.
+1. `kube-apiserver`accepts the --authorization-mode option to change the authorization tool in use.
