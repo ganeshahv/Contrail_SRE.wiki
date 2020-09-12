@@ -4,6 +4,8 @@
 
 ### Azure
 
+1. ![](https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/47d9d677-75bd-4328-ae40-f9d9aa3ffd87/h/547.png)
+
 1. Azure only supports Availability Zones in certain regions.
 1. Virtual Network Gateways are used for Hybrid Connectivity termination constructs for VPN or Express Route.
 1. ResourceGroup groups items together for better organization control of a specific workload.
