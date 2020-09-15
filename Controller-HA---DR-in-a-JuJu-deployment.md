@@ -1,6 +1,6 @@
 ### Failure
 
-In a cluster with 2n + 1 controllers, failure of nodes could lead to loss of quorum.
+In a cluster with 2n + 1 controllers, failure of a majority number of nodes could lead to loss of quorum.
 
 ### Recovery
 
