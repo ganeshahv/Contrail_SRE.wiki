@@ -9,6 +9,7 @@
 ```
 api: initializing (Zookeeper:Zookeeper[Connection to zookeeper lost. Retrying] connection down)
 schema: initializing (Zookeeper:Zookeeper[Connection to zookeeper lost. Retrying] connection down)```
+```
 
 ### Steps
 
@@ -28,5 +29,5 @@ schema: initializing (Zookeeper:Zookeeper[Connection to zookeeper lost. Retrying
 ### References:
 
 1. [Why Zookeeper runs on Odd number of nodes](https://www.corejavaguru.com/blog/bigdata/why-zookeeper-on-odd-number-nodes#:~:text=In%20ZooKeeper%2C%20an%20even%20number,(%3E4%2F2))
-1. [Zookeeper Quorum](https://medium.com/@akashsingla19/zookeeper-quorum-44906bb17d74](https://medium.com/@akashsingla19/zookeeper-quorum-44906bb17d74)
+1. [Zookeeper Quorum](https://medium.com/@akashsingla19/zookeeper-quorum-44906bb17d74)
 1. [Cassandra Calculator](https://www.ecyrd.com/cassandracalculator/)
