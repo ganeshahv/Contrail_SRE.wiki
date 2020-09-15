@@ -19,6 +19,8 @@ schema: initializing (Zookeeper:Zookeeper[Connection to zookeeper lost. Retrying
    1. Remove the two nodes which are down.
    1. Add the spare-node, with config_database role only.
    1. Change the CONFIGDB_NODES under contrail_configuration to include the new node.
+
+      `CONFIGDB_NODES: <Add the new node along with the remaining nodes>`
 4. Re-run the ansible deployment under `/root/contrail-ansible-deployer`
 
 `ansible-playbook -i inventory -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml playbooks/configure_instances.yml`
