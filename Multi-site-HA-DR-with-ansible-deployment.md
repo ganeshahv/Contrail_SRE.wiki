@@ -11,7 +11,7 @@ api: initializing (Zookeeper:Zookeeper[Connection to zookeeper lost. Retrying] c
 schema: initializing (Zookeeper:Zookeeper[Connection to zookeeper lost. Retrying] connection down)```
 ```
 
-### Steps
+### Disaster Recovery - Steps
 
 1. Select a spare node as the third controller.
 2. In the command node get inside the ansible-player docker.
@@ -22,11 +22,15 @@ schema: initializing (Zookeeper:Zookeeper[Connection to zookeeper lost. Retrying
 
       `CONFIGDB_NODES: <Add the new node along with the remaining nodes>`
 4. Re-run the ansible deployment under `/root/contrail-ansible-deployer`
-
 `ansible-playbook -i inventory -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml playbooks/configure_instances.yml`
    1. If there is an error pointing to: `Internal Server Error for url: http://<IP>:8082/virtual-routers`, stop the config_api docker on the active controllers and re-run the playbook. 
    1. `ansible-playbook -i inventory -e config_file=/var/tmp/contrail_cluster/<cluster_id>/instances.yml playbooks/install_contrail.yml`
 
+### Site Recovery
+
+5. Boot up the failed nodes.
+   1. Rerun the ansible-playbooks(`configure_instances`, `install_openstack` and `install_contrail`) with the the original instances.yml file. 
+6. Shutdown the spare controller node. 
 
 ### References:
 
