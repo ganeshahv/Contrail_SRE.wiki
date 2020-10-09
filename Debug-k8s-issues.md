@@ -1,4 +1,4 @@
-## Problem-1
+### Problem-1
 
 ```
 ubuntu@ip-172-31-32-211:~$ kubectl get nodes -o wide
@@ -16,7 +16,7 @@ export KUBECONFIG=/home/ubuntu/.kube/config
 kubectl get nodes
 ```
 
-## Problem-2
+### Problem-2
 
 PersistentVolume and PersistentVolumeClaim stuck in `Terminating` state
 
@@ -38,7 +38,7 @@ persistentvolume/10gpv01 edited
 ubuntu@ip-172-31-32-211:~$ kubectl edit pvc myclaim
 persistentvolumeclaim/myclaim edited
 ```
-## Problem-3
+### Problem-3
 
 Unable to do a curl to the master k8s node when using a Ingress.
 Only the worker node is listed in the endpoint info. 
@@ -114,6 +114,29 @@ ubuntu@ip-172-31-32-211:~$ curl  -H "Host: www.shourya.com" http://k8smaster
 <head>
 <titleShourya</title>
 ```
+
+### Problem-4
+
+coredns-pods are stuck inContainerCreatingstatus
+
+### Soln-1
+
+Delete the pods and check to see they show a Running state.
+
+### Soln-2
+
+1. On the master node, do a `kubeadm reset`, then a `kubeadm init`.
+2. On the worker node, do a `kubeadm reset`.
+3. To clean the CNI configuration, remove /etc/cni/net.d on both the nodes.
+4. Do a `kubeadm init` on the master.
+5. Do a `kubeadm join` on the worker.
+6. On the master node, do the following:
+```
+ mkdir -p $HOME/.kube
+ sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+ sudo chown $(id -u):$(id -g) $HOME/.kube/config
+```
+7. Enable CNI by doing a `kubectl apply -f calico.yaml` on the master node.
 
 
 
