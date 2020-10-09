@@ -128,15 +128,28 @@ Delete the pods and check to see they show a Running state.
 1. On the master node, do a `kubeadm reset`, then a `kubeadm init`.
 2. On the worker node, do a `kubeadm reset`.
 3. To clean the CNI configuration, remove /etc/cni/net.d on both the nodes.
-4. Do a `kubeadm init` on the master.
-5. Do a `kubeadm join` on the worker.
-6. On the master node, do the following:
+4. On the master node, backup the cert files
+```
+sudo mv /etc/kubernetes/pki/apiserver.key /etc/kubernetes/pki/apiserver.key.old
+sudo mv /etc/kubernetes/pki/apiserver.crt /etc/kubernetes/pki/apiserver.crt.old
+sudo mv /etc/kubernetes/pki/apiserver-kubelet-client.crt /etc/kubernetes/pki/apiserver-kubelet-client.crt.old
+sudo mv /etc/kubernetes/pki/apiserver-kubelet-client.key /etc/kubernetes/pki/apiserver-kubelet-client.key.old
+sudo mv /etc/kubernetes/pki/front-proxy-client.crt /etc/kubernetes/pki/front-proxy-client.crt.old
+sudo mv /etc/kubernetes/pki/front-proxy-client.key /etc/kubernetes/pki/front-proxy-client.key.old
+```
+5. On the worker nodem remove the crt files
+```
+rm -rf /etc/kubernetes/pki/ca.crt
+```
+6. Do a `kubeadm init` on the master.
+7. Do a `kubeadm join` on the worker.
+8. On the master node, do the following:
 ```
  mkdir -p $HOME/.kube
  sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
  sudo chown $(id -u):$(id -g) $HOME/.kube/config
 ```
-7. Enable CNI by doing a `kubectl apply -f calico.yaml` on the master node.
+9. Enable CNI by doing a `kubectl apply -f calico.yaml` on the master node.
 
 
 
