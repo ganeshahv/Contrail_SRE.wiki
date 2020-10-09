@@ -117,7 +117,7 @@ ubuntu@ip-172-31-32-211:~$ curl  -H "Host: www.shourya.com" http://k8smaster
 
 ### Problem-4
 
-coredns-pods are stuck inContainerCreatingstatus
+coredns-pods are stuck in `ContainerCreating` status
 
 ### Soln-1
 
