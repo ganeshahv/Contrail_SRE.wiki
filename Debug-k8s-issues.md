@@ -119,37 +119,40 @@ ubuntu@ip-172-31-32-211:~$ curl  -H "Host: www.shourya.com" http://k8smaster
 
 coredns-pods are stuck in `ContainerCreating` status
 
-### Soln-1
+### Soln
 
 Delete the pods and check to see they show a Running state.
 
-### Soln-2
+### Problem-5
 
-1. On the master node, do a `kubeadm reset`, then a `kubeadm init`.
-2. On the worker node, do a `kubeadm reset`.
-3. To clean the CNI configuration, remove /etc/cni/net.d on both the nodes.
-4. On the master node, backup the cert files
 ```
-sudo mv /etc/kubernetes/pki/apiserver.key /etc/kubernetes/pki/apiserver.key.old
-sudo mv /etc/kubernetes/pki/apiserver.crt /etc/kubernetes/pki/apiserver.crt.old
-sudo mv /etc/kubernetes/pki/apiserver-kubelet-client.crt /etc/kubernetes/pki/apiserver-kubelet-client.crt.old
-sudo mv /etc/kubernetes/pki/apiserver-kubelet-client.key /etc/kubernetes/pki/apiserver-kubelet-client.key.old
-sudo mv /etc/kubernetes/pki/front-proxy-client.crt /etc/kubernetes/pki/front-proxy-client.crt.old
-sudo mv /etc/kubernetes/pki/front-proxy-client.key /etc/kubernetes/pki/front-proxy-client.key.old
+ubuntu@ip-172-31-32-211:~$ kubectl get nodes
+Unable to connect to the server: x509: certificate signed by unknown authority (possibly because of "crypto/rsa: verification error" while trying to verify candidate authority certificate "kubernetes")
 ```
-5. On the worker nodem remove the crt files
+
+### Soln - Reset the cluster
+
+1. On both the master and worker nodes, do a `kubeadm reset`.
+2. On both the master and worker nodes, clean the CNI configuration, pki files, `etcd` directory and flush the IP Tables. 
 ```
-rm -rf /etc/kubernetes/pki/ca.crt
+rm -rf /etc/cni/net.d
+rm -rf /etc/kubernetes/pki/*
+rm -rf /var/lib/etcd/*
+iptables --flush
 ```
-6. Do a `kubeadm init` on the master.
-7. Do a `kubeadm join` on the worker.
-8. On the master node, do the following:
+3. On the master node, clean up the conf file
+```
+rm -rf /home/ubuntu/.kube/config
+```
+4. Do a `kubeadm init` on the master.
+5. Do a `kubeadm join` on the worker.
+6. On the master node, do the following:
 ```
  mkdir -p $HOME/.kube
  sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
  sudo chown $(id -u):$(id -g) $HOME/.kube/config
 ```
-9. Enable CNI by doing a `kubectl apply -f calico.yaml` on the master node.
+7. Enable CNI by doing a `kubectl apply -f calico.yaml` on the master node.
 
 
 
