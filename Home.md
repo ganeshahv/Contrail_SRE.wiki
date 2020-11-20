@@ -64,6 +64,7 @@ Linux Fundamentals:
 3. [Debug-k8s-issues](https://github.com/ganeshahv/Contrail_SRE/wiki/Debug-k8s-issues)
 4. [API-usage-in-k8s](https://github.com/ganeshahv/Contrail_SRE/wiki/API-usage-in-k8s)
 5. [Docker-Backup/Restore/Upgrade](https://github.com/ganeshahv/Contrail_SRE/wiki/Backup-and-Restore-Upgrade-a-Container)
+6. [Bridge-Networking on a KVM Host](https://github.com/ganeshahv/Contrail_SRE/wiki/Bridge-Networking-on-a-KVM-Host)
 
 Multicloud:
 
