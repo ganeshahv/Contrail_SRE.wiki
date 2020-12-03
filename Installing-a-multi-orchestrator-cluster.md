@@ -3,13 +3,13 @@
 1]. Use the following file to first install Command, Contrail-Controller, Openstack and Appformix:
 
 
-https://github.com/ganeshahv/Contrail_SRE/blob/master/instances_non_nested_k8s.yml
+https://github.com/ganeshahv/Contrail_SRE/blob/master/Deployment/Cert/instances_non_nested_k8s.yml
 
-https://github.com/ganeshahv/Contrail_SRE/blob/master/command_servers.yml
+https://github.com/ganeshahv/Contrail_SRE/blob/master/Deployment/vCenter/command_servers_vcenter.yml
 
 2]. To install k8s in a non-nested mode, use atleast 3 new nodes/VMs, with one of them acting as k8s_master and the other 2 as k8s_nodes as in this file: 
 
-https://github.com/ganeshahv/Contrail_SRE/blob/master/instances_combined.yml
+https://github.com/ganeshahv/Contrail_SRE/blob/master/Deployment/Cert/instances_combined_cert_exam.yml
 
 3]. Inside the contrail_command docker, get into the ansible-deployer directory at the below location: 
 
