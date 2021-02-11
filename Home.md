@@ -60,6 +60,7 @@ Technical Discussions:
 Programming:
 
 1. [Clock-Angle](https://github.com/ganeshahv/Contrail_SRE/wiki/Clock-Angle)
+2. [Palindrom-check](https://github.com/ganeshahv/Contrail_SRE/wiki/Palindrome-check)
 
 
 Linux Fundamentals:
