@@ -61,6 +61,7 @@ Programming:
 
 1. [Clock-Angle](https://github.com/ganeshahv/Contrail_SRE/wiki/Clock-Angle)
 2. [Palindrome-check](https://github.com/ganeshahv/Contrail_SRE/wiki/Palindrome-check)
+3. [Anagram-check](https://github.com/ganeshahv/Contrail_SRE/wiki/Anagram-check)
 
 
 Linux Fundamentals:
